@@ -8,9 +8,9 @@
     "id": 48082970099,
     "branch": "main",
     "workflow": "Canglan Cloud Autonomous Fuzz and Quality Review",
-    "status": "queued",
+    "status": "in_progress",
     "conclusion": null,
-    "last_event_utc": "2026-12-08T14:34:14Z",
+    "last_event_utc": "2026-12-08T14:34:31Z",
     "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/48082970099"
   },
   "recovery": {
@@ -19,5 +19,5 @@
     "instruction": "Read last SHA, CI outcome and next action. Resume without overriding Work."
   },
   "threshold_minutes": 90,
-  "checked_at_utc": "2026-12-08T14:34:44+00:00"
+  "checked_at_utc": "2026-12-08T14:35:17+00:00"
 }
