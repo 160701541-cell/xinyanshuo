@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 24,
+      "title": "Wanshi UI: introduce regional travel map",
+      "branch": "ui/wanshi-map-phase1",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-15T17:26:35Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/24"
+    },
+    {
       "number": 16,
       "title": "P0-G3: 18 real 3D construction assets, measured blueprint and staged paid worker survey OTA",
       "branch": "work/p0g3-site-materials",
@@ -311,5 +321,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-14T19:29:05Z"
+  "observed_at_utc": "2026-12-15T17:26:35Z"
 }
