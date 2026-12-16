@@ -4,6 +4,17 @@
   "source": "GitHub Actions workflow_run events (not API polling)",
   "runs": [
     {
+      "id": 49820351061,
+      "workflow": "Canglan Cloud Autonomous Fuzz and Quality Review",
+      "scope": "开发质量检查",
+      "branch": "main",
+      "status": "queued",
+      "conclusion": null,
+      "created_utc": "2026-12-16T14:30:17Z",
+      "last_event_utc": "2026-12-16T14:30:17Z",
+      "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/49820351061"
+    },
+    {
       "id": 49672297660,
       "workflow": "Canglan Cloud Autonomous Fuzz and Quality Review",
       "scope": "开发质量检查",
@@ -266,17 +277,6 @@
       "created_utc": "2026-11-21T11:14:02Z",
       "last_event_utc": "2026-11-21T11:14:28Z",
       "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/44898117565"
-    },
-    {
-      "id": 44730540452,
-      "workflow": "Canglan Cloud Autonomous Fuzz and Quality Review",
-      "scope": "开发质量检查",
-      "branch": "main",
-      "status": "completed",
-      "conclusion": "success",
-      "created_utc": "2026-11-20T11:48:09Z",
-      "last_event_utc": "2026-11-20T11:48:31Z",
-      "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/44730540452"
     }
   ],
   "pull_requests": [
@@ -331,5 +331,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-16T06:01:06Z"
+  "observed_at_utc": "2026-12-16T14:30:17Z"
 }
