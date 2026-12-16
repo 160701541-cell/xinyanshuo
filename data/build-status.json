@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 24,
+      "title": "Wanshi UI: introduce regional travel map",
+      "branch": "ui/wanshi-map-phase1",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-16T04:58:30Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/24"
+    },
+    {
       "number": 25,
       "title": "Wanshi: world event pool, NPC knowledge and stress tests",
       "branch": "world/simulation-events-knowledge",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-16T01:43:07Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/25"
-    },
-    {
-      "number": 24,
-      "title": "Wanshi UI: introduce regional travel map",
-      "branch": "ui/wanshi-map-phase1",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-16T01:35:40Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/24"
     },
     {
       "number": 16,
@@ -331,5 +331,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-16T01:43:07Z"
+  "observed_at_utc": "2026-12-16T04:58:30Z"
 }
