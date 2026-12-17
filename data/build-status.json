@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 47,
+      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
+      "branch": "feat/visual-overhaul",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T08:25:57Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
+    },
+    {
       "number": 50,
       "title": "fix(input): add pure HUD touch-zone policy",
       "branch": "feat/touch-zones-policy",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T08:25:30Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/50"
-    },
-    {
-      "number": 47,
-      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
-      "branch": "feat/visual-overhaul",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T08:23:00Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
     },
     {
       "number": 39,
@@ -491,5 +491,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T08:25:30Z"
+  "observed_at_utc": "2026-12-17T08:25:57Z"
 }
