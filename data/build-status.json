@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 56,
+      "title": "[Draft] Make village v4 Blender GLB reproducible from repository sources",
+      "branch": "fix/blender-v4-reproducible-glb",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:35:55Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/56"
+    },
+    {
       "number": 55,
       "title": "T04 村落切片审查最小修订：语料元数据归位 + select 过滤双角色话本（草稿，待拍板）",
       "branch": "fix/t04-village-audit",
@@ -519,16 +529,6 @@
       "draft": true,
       "last_event_utc": "2026-10-14T19:46:16Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/16"
-    },
-    {
-      "number": 15,
-      "title": "P0-G2: scoped signed sky-shaft hot update for v165 (no native rebuild)",
-      "branch": "release/p0g2-sky-shafts",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-10-14T14:13:46Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/15"
     }
   ],
   "signed_release": {
@@ -541,5 +541,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:27:39Z"
+  "observed_at_utc": "2026-12-17T11:35:55Z"
 }
