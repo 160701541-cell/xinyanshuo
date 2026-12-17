@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 36,
+      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
+      "branch": "feat/destruction-prototype",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T04:52:54Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
+    },
+    {
       "number": 42,
       "title": "[外包-06] 战斗招式库：66 项能力与玩家/NPC 共用结算",
       "branch": "feat/combat-moves-data",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T04:52:30Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/42"
-    },
-    {
-      "number": 36,
-      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
-      "branch": "feat/destruction-prototype",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T04:51:51Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
     },
     {
       "number": 40,
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T04:52:30Z"
+  "observed_at_utc": "2026-12-17T04:52:54Z"
 }
