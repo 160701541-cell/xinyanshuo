@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "canglan-development-watchdog",
-  "light": "green",
-  "reason": "LATEST_WORKFLOW_SUCCEEDED",
+  "light": "yellow",
+  "reason": "WORKFLOW_AWAITING_RESULT",
   "meaning": "GitHub workflow health only; not ChatGPT internal thinking health",
   "evidence": {
-    "id": 49820351061,
+    "id": 50026113500,
     "branch": "main",
     "workflow": "Canglan Cloud Autonomous Fuzz and Quality Review",
-    "status": "completed",
-    "conclusion": "success",
-    "last_event_utc": "2026-12-16T14:30:52Z",
-    "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/49820351061"
+    "status": "queued",
+    "conclusion": null,
+    "last_event_utc": "2026-12-17T09:57:57Z",
+    "run_url": "https://github.com/160701541-cell/canglan-world/actions/runs/50026113500"
   },
   "recovery": {
     "checkpoint": "docs/WORK_RESUME_CHECKPOINT.json",
@@ -19,5 +19,5 @@
     "instruction": "Read last SHA, CI outcome and next action. Resume without overriding Work."
   },
   "threshold_minutes": 90,
-  "checked_at_utc": "2026-12-17T09:26:53+00:00"
+  "checked_at_utc": "2026-12-17T09:58:26+00:00"
 }
