@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 57,
+      "title": "[Draft] Repair Android emulator smoke workflow for v0.4.13",
+      "branch": "fix/emulator-smoke-v0.4.13",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:37:53Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/57"
+    },
+    {
       "number": 56,
       "title": "[Draft] Make village v4 Blender GLB reproducible from repository sources",
       "branch": "fix/blender-v4-reproducible-glb",
@@ -519,16 +529,6 @@
       "draft": true,
       "last_event_utc": "2026-12-16T01:43:07Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/25"
-    },
-    {
-      "number": 16,
-      "title": "P0-G3: 18 real 3D construction assets, measured blueprint and staged paid worker survey OTA",
-      "branch": "work/p0g3-site-materials",
-      "scope": "Work开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-10-14T19:46:16Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/16"
     }
   ],
   "signed_release": {
@@ -541,5 +541,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:35:55Z"
+  "observed_at_utc": "2026-12-17T11:37:53Z"
 }
