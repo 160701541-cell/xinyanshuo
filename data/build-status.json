@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 39,
+      "title": "[外包-04] NPC 对话语料扩充：结构化元数据与事实门控接入",
+      "branch": "feat/dialogue-corpus",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T03:34:24Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/39"
+    },
+    {
       "number": 46,
       "title": "[外包-08] 生态可见化最终版：需求行为与 PathSpeed 实际路线",
       "branch": "feat/ecology-visible-final",
@@ -299,16 +309,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T03:25:59Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/41"
-    },
-    {
-      "number": 39,
-      "title": "[外包-04] NPC 对话语料扩充：结构化元数据与事实门控接入",
-      "branch": "feat/dialogue-corpus",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T03:18:37Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/39"
     },
     {
       "number": 42,
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T03:33:39Z"
+  "observed_at_utc": "2026-12-17T03:34:24Z"
 }
