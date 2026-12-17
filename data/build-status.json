@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 44,
+      "title": "[外包-03] 音频系统：Android 后端、场景音乐与事件总线生命周期",
+      "branch": "feat/audio-system-final",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T03:14:22Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/44"
+    },
+    {
       "number": 39,
       "title": "[外包-04] NPC 对话语料扩充：结构化元数据与事实门控接入",
       "branch": "feat/dialogue-corpus",
@@ -431,5 +441,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T03:12:29Z"
+  "observed_at_utc": "2026-12-17T03:14:22Z"
 }
