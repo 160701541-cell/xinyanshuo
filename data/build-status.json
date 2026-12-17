@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 36,
+      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
+      "branch": "feat/destruction-prototype",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T05:09:43Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
+    },
+    {
       "number": 35,
       "title": "[外包-01] 物理引擎一期：纯 Kotlin 3D AABB 原型",
       "branch": "feat/physics-prototype",
@@ -299,16 +309,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T04:53:01Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/40"
-    },
-    {
-      "number": 36,
-      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
-      "branch": "feat/destruction-prototype",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T04:52:54Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
     },
     {
       "number": 42,
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T05:09:37Z"
+  "observed_at_utc": "2026-12-17T05:09:43Z"
 }
