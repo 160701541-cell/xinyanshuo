@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 42,
+      "title": "[外包-06] 战斗招式库：66 项能力与玩家/NPC 共用结算",
+      "branch": "feat/combat-moves-data",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T03:06:56Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/42"
+    },
+    {
       "number": 35,
       "title": "[外包-01] 物理引擎一期：纯 Kotlin 3D AABB 原型",
       "branch": "feat/physics-prototype",
@@ -309,16 +319,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T03:02:18Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/43"
-    },
-    {
-      "number": 42,
-      "title": "[外包-06] 战斗招式库：66 项能力与玩家/NPC 共用结算",
-      "branch": "feat/combat-moves-data",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T02:58:51Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/42"
     },
     {
       "number": 41,
@@ -431,5 +431,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T03:05:19Z"
+  "observed_at_utc": "2026-12-17T03:06:56Z"
 }
