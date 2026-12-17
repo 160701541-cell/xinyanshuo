@@ -287,7 +287,7 @@
       "scope": "开发分支",
       "state": "open",
       "draft": true,
-      "last_event_utc": "2026-12-17T11:10:12Z",
+      "last_event_utc": "2026-12-17T11:10:18Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/52"
     },
     {
@@ -511,5 +511,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:10:12Z"
+  "observed_at_utc": "2026-12-17T11:10:18Z"
 }
