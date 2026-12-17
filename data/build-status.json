@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 36,
+      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
+      "branch": "feat/destruction-prototype",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T04:01:10Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
+    },
+    {
       "number": 40,
       "title": "[外包-07] 宗门建筑群生成器：地形约束、道路连通与台阶诊断",
       "branch": "feat/sect-generator",
@@ -299,16 +309,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T04:00:25Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/35"
-    },
-    {
-      "number": 36,
-      "title": "[外包-02] 结构破坏原型：构件图、连接失效与修复",
-      "branch": "feat/destruction-prototype",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T03:59:11Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/36"
     },
     {
       "number": 39,
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T04:00:37Z"
+  "observed_at_utc": "2026-12-17T04:01:10Z"
 }
