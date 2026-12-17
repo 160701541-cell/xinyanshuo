@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 47,
+      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
+      "branch": "feat/visual-overhaul",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T06:20:26Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
+    },
+    {
       "number": 48,
       "title": "T13: isolated JUnit verification for physics, destruction and sect generation",
       "branch": "feat/three-branch-test-report",
@@ -299,16 +309,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T06:19:28Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/39"
-    },
-    {
-      "number": 47,
-      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
-      "branch": "feat/visual-overhaul",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T06:17:56Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
     },
     {
       "number": 36,
@@ -471,5 +471,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T06:19:35Z"
+  "observed_at_utc": "2026-12-17T06:20:26Z"
 }
