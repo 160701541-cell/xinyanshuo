@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 51,
+      "title": "[WIP] Add platform-neutral touch ownership contract",
+      "branch": "feat/input-ownership-contract",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T09:38:46Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/51"
+    },
+    {
       "number": 50,
       "title": "fix(input): add pure HUD touch-zone policy",
       "branch": "feat/touch-zones-policy",
@@ -491,5 +501,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T09:26:24Z"
+  "observed_at_utc": "2026-12-17T09:38:46Z"
 }
