@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 38,
+      "title": "[外包-05] 物品数据库扩充：新增 104 项并保持旧条目兼容",
+      "branch": "feat/item-database",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T04:43:08Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/38"
+    },
+    {
       "number": 35,
       "title": "[外包-01] 物理引擎一期：纯 Kotlin 3D AABB 原型",
       "branch": "feat/physics-prototype",
@@ -381,16 +391,6 @@
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/43"
     },
     {
-      "number": 38,
-      "title": "[外包-05] 物品数据库扩充：新增 104 项并保持旧条目兼容",
-      "branch": "feat/item-database",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T02:46:08Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/38"
-    },
-    {
       "number": 26,
       "title": "[工程管理] 建立《万世》八项外包任务书与验收规范",
       "branch": "docs/outsourcing-work-orders",
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T04:42:41Z"
+  "observed_at_utc": "2026-12-17T04:43:08Z"
 }
