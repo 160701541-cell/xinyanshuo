@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 47,
+      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
+      "branch": "feat/visual-overhaul",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T08:02:14Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
+    },
+    {
       "number": 49,
       "title": "Fix collapsed camera controls in UI QA tests",
       "branch": "fix/qa-control-panel-tests",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T07:59:04Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/49"
-    },
-    {
-      "number": 47,
-      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
-      "branch": "feat/visual-overhaul",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T07:58:18Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
     },
     {
       "number": 39,
@@ -481,5 +481,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T07:59:04Z"
+  "observed_at_utc": "2026-12-17T08:02:14Z"
 }
