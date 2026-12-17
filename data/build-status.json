@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 48,
+      "title": "T13: isolated JUnit verification for physics, destruction and sect generation",
+      "branch": "feat/three-branch-test-report",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T06:19:35Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/48"
+    },
+    {
       "number": 39,
       "title": "[外包-04] NPC 对话语料扩充：结构化元数据与事实门控接入",
       "branch": "feat/dialogue-corpus",
@@ -461,5 +471,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T06:19:28Z"
+  "observed_at_utc": "2026-12-17T06:19:35Z"
 }
