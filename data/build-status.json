@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 40,
+      "title": "[外包-07] 宗门建筑群生成器：地形约束、道路连通与台阶诊断",
+      "branch": "feat/sect-generator",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T04:41:27Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/40"
+    },
+    {
       "number": 35,
       "title": "[外包-01] 物理引擎一期：纯 Kotlin 3D AABB 原型",
       "branch": "feat/physics-prototype",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T04:40:53Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/35"
-    },
-    {
-      "number": 40,
-      "title": "[外包-07] 宗门建筑群生成器：地形约束、道路连通与台阶诊断",
-      "branch": "feat/sect-generator",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T04:39:33Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/40"
     },
     {
       "number": 36,
@@ -451,5 +451,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T04:40:53Z"
+  "observed_at_utc": "2026-12-17T04:41:27Z"
 }
