@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 53,
+      "title": "[Draft] Fix emulator acceptance SDK bootstrap and PR trigger",
+      "branch": "fix/emulator-acceptance-sdk-bootstrap",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:20:21Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/53"
+    },
+    {
       "number": 52,
       "title": "[Draft] Fix Filament village scene compile and runtime timing",
       "branch": "fix/village3d-runtime-correctness",
@@ -511,5 +521,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:10:18Z"
+  "observed_at_utc": "2026-12-17T11:20:21Z"
 }
