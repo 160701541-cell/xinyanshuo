@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 57,
+      "title": "[Draft] Repair Android emulator smoke workflow for v0.4.13",
+      "branch": "fix/emulator-smoke-v0.4.13",
+      "scope": "开发分支",
+      "state": "closed",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:41:59Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/57"
+    },
+    {
       "number": 58,
       "title": "[Draft] Fix NPC tap timing against the monotonic scene clock",
       "branch": "fix/scene-clock-tap-timing",
@@ -319,16 +329,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T11:38:37Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/54"
-    },
-    {
-      "number": 57,
-      "title": "[Draft] Repair Android emulator smoke workflow for v0.4.13",
-      "branch": "fix/emulator-smoke-v0.4.13",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T11:37:53Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/57"
     },
     {
       "number": 53,
@@ -541,5 +541,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:41:37Z"
+  "observed_at_utc": "2026-12-17T11:41:59Z"
 }
