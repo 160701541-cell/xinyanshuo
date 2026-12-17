@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 47,
+      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
+      "branch": "feat/visual-overhaul",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T06:03:03Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
+    },
+    {
       "number": 39,
       "title": "[外包-04] NPC 对话语料扩充：结构化元数据与事实门控接入",
       "branch": "feat/dialogue-corpus",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T05:42:33Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/39"
-    },
-    {
-      "number": 47,
-      "title": "T11: Wanshi global visual overhaul — audit and art direction foundation",
-      "branch": "feat/visual-overhaul",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T05:33:41Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/47"
     },
     {
       "number": 36,
@@ -461,5 +461,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T05:42:33Z"
+  "observed_at_utc": "2026-12-17T06:03:03Z"
 }
