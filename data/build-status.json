@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 56,
+      "title": "[Draft] Make village v4 Blender GLB reproducible from repository sources",
+      "branch": "fix/blender-v4-reproducible-glb",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:42:35Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/56"
+    },
+    {
       "number": 57,
       "title": "[Draft] Repair Android emulator smoke workflow for v0.4.13",
       "branch": "fix/emulator-smoke-v0.4.13",
@@ -299,16 +309,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T11:41:37Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/58"
-    },
-    {
-      "number": 56,
-      "title": "[Draft] Make village v4 Blender GLB reproducible from repository sources",
-      "branch": "fix/blender-v4-reproducible-glb",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T11:40:17Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/56"
     },
     {
       "number": 55,
@@ -541,5 +541,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:41:59Z"
+  "observed_at_utc": "2026-12-17T11:42:35Z"
 }
