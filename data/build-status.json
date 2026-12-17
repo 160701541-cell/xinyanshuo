@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 42,
+      "title": "[外包-06] 战斗招式库：66 项能力与玩家/NPC 共用结算",
+      "branch": "feat/combat-moves-data",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T03:15:44Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/42"
+    },
+    {
       "number": 44,
       "title": "[外包-03] 音频系统：Android 后端、场景音乐与事件总线生命周期",
       "branch": "feat/audio-system-final",
@@ -309,16 +319,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T03:12:29Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/39"
-    },
-    {
-      "number": 42,
-      "title": "[外包-06] 战斗招式库：66 项能力与玩家/NPC 共用结算",
-      "branch": "feat/combat-moves-data",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T03:07:11Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/42"
     },
     {
       "number": 35,
@@ -441,5 +441,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T03:15:08Z"
+  "observed_at_utc": "2026-12-17T03:15:44Z"
 }
