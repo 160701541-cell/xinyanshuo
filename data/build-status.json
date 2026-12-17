@@ -281,6 +281,16 @@
   ],
   "pull_requests": [
     {
+      "number": 58,
+      "title": "[Draft] Fix NPC tap timing against the monotonic scene clock",
+      "branch": "fix/scene-clock-tap-timing",
+      "scope": "开发分支",
+      "state": "open",
+      "draft": true,
+      "last_event_utc": "2026-12-17T11:49:14Z",
+      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/58"
+    },
+    {
       "number": 56,
       "title": "[Draft] Make village v4 Blender GLB reproducible from repository sources",
       "branch": "fix/blender-v4-reproducible-glb",
@@ -289,16 +299,6 @@
       "draft": true,
       "last_event_utc": "2026-12-17T11:46:53Z",
       "pr_url": "https://github.com/160701541-cell/canglan-world/pull/56"
-    },
-    {
-      "number": 58,
-      "title": "[Draft] Fix NPC tap timing against the monotonic scene clock",
-      "branch": "fix/scene-clock-tap-timing",
-      "scope": "开发分支",
-      "state": "open",
-      "draft": true,
-      "last_event_utc": "2026-12-17T11:44:35Z",
-      "pr_url": "https://github.com/160701541-cell/canglan-world/pull/58"
     },
     {
       "number": 57,
@@ -541,5 +541,5 @@
     "pck_revision": 208,
     "pck_sha256": "d1feda6b468ab483ef84e26a78e0c1745ec373df00106e665115be325a3e091c"
   },
-  "observed_at_utc": "2026-12-17T11:46:53Z"
+  "observed_at_utc": "2026-12-17T11:49:14Z"
 }
